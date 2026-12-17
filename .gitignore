@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+dist/
+build/
+*.egg-info/
+
+# Local inventory & secrets (NEVER commit real servers or keys)
+servers.json
+*.pem
+*.key
+*.ppk
+*.tlp
+.env

@@ -1,0 +1,26 @@
+{
+  "servers": {
+    "prod-linux-01": {
+      "os": "linux",
+      "shell": "bash",
+      "host": "192.168.1.10",
+      "port": 22,
+      "username": "deploy",
+      "key_path": "~/.ssh/id_ed25519",
+      "known_hosts": "~/.ssh/known_hosts",
+      "read_only": false,
+      "tags": ["linux", "web"]
+    },
+    "win-app-01": {
+      "os": "windows",
+      "shell": "powershell",
+      "host": "192.168.1.20",
+      "port": 22,
+      "username": "Administrator",
+      "key_path": "~/.ssh/id_ed25519_win",
+      "known_hosts": "~/.ssh/known_hosts",
+      "read_only": false,
+      "tags": ["windows", "bitvise-server"]
+    }
+  }
+}
